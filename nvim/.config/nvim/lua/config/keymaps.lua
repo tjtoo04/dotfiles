@@ -6,6 +6,8 @@ local opts = { noremap = true, silent = true }
 vim.keymap.set("n", "<C-d>", "<C-d>zz", { remap = true })
 vim.keymap.set("n", "<C-u>", "<C-u>zz", { remap = true })
 
+vim.keymap.set("n", "<Leader>e", ":NnnPicker<Return>", { remap = true })
+
 -- Save file and quit
 vim.keymap.set("n", "<Leader>w", ":update<Return>", opts)
 vim.keymap.set("n", "<Leader>q", ":quit<Return>", opts)
