@@ -46,6 +46,10 @@ export NNN_PLUG="p:preview-tui;c:fzcd;z:autojump"
 export NNN_FIFO="/tmp/nnn.fifo"
 export NNN_TERMINAL="/bin/ghostty"
 
+#.NET
+export DOTNET_ROOT=$HOME/.dotnet
+export PATH=$PATH:$DOTNET_ROOT:$DOTNET_ROOT/tools
+
 alias ls='eza -G --icons --git'
 alias src='source ~/.bashrc'
 alias dc='./Discord/discord > /dev/null 2>&1 &'

@@ -9,3 +9,9 @@ vim.g["nnn#layout"] = {
     highlight = "Comment",
   },
 }
+
+vim.filetype.add({
+  extension = {
+    cshtml = "razor",
+  },
+})
