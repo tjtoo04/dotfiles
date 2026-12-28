@@ -42,7 +42,7 @@ export EDITOR="/bin/nvim"
 BLK="04" CHR="04" DIR="04" EXE="00" REG="00" HARDLINK="00" SYMLINK="06" MISSING="00" ORPHAN="01" FIFO="0F" SOCK="0F" OTHER="02"
 export NNN_FCOLORS="$BLK$CHR$DIR$EXE$REG$HARDLINK$SYMLINK$MISSING$ORPHAN$FIFO$SOCK$OTHER"
 export NNN_COPIER="wl-copy"
-export NNN_PLUG="p:preview-tui;c:fzcd;z:autojump"
+export NNN_PLUG='p:preview-tui;c:fzcd;z:autojump;X:!hatchzip extract -y "$nnn";x:!hatchzip extract --keep-archive "$nnn";k:!hatchzip check "$nnn";M:-!glow -p "$nnn"'
 export NNN_FIFO="/tmp/nnn.fifo"
 export NNN_TERMINAL="/bin/ghostty"
 

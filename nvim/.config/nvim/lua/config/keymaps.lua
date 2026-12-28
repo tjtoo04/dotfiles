@@ -34,3 +34,11 @@ vim.keymap.set("n", "<C-S-h>", "<C-w><")
 vim.keymap.set("n", "<C-S-l>", "<C-w>>")
 vim.keymap.set("n", "<C-S-k>", "<C-w>+")
 vim.keymap.set("n", "<C-S-j>", "<C-w>-")
+
+-- Open markdown in preview
+vim.keymap.set("n", "<leader>pm", function()
+  local file = vim.fn.shellescape(vim.fn.expand("%:p"))
+  Snacks.terminal("glow -p " .. file, {
+    win = { position = "float", border = "rounded" },
+  })
+end)
