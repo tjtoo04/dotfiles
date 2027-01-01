@@ -1,0 +1,14 @@
+[Unit]
+Description=LocalShare local network file server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+ExecStart=/usr/local/bin/localshare
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
